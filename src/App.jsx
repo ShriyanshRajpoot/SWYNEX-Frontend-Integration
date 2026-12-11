@@ -6,7 +6,7 @@ import {
   Menu, Bell, BarChart3, ArrowDownUp, PlusCircle, MinusCircle, Download, ShoppingCart, Settings as SettingsIcon, RotateCcw, Moon, Sun
 } from 'lucide-react'
 
-const API_URL = 'http://localhost:5000/api/products'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/products'
 
 function App() {
   const [products, setProducts] = useState([])
