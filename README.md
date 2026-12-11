@@ -45,13 +45,13 @@ A full-stack inventory management application designed to help businesses manage
 ## 📸 Screenshots
 
 ### Dashboard
-![StockWise Dashboard](screenshots/dashboard)
+![StockWise Dashboard](screenshots/dashboard.png.png)
 
 ### Product Management
-![Product Management](screenshots/products)
+![Product Management](screenshots/products.png.png)
 
 ### Add Product
-![Add Product](screenshots/add-product)
+![Add Product](screenshots/add-product.png.png)
 
 ## ⚙️ Local Setup Instructions
 
