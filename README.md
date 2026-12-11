@@ -1,16 +1,122 @@
-# React + Vite
+# 📦 StockWise – Inventory Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack inventory management application designed to help businesses manage products, monitor stock levels, track inventory value, and identify low-stock items through a clean and modern dashboard.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** [StockWise Live App](https://swynex-frontend-integration-nu.vercel.app/)
+- **Backend API:** https://swynex-backend-api-and-database-hbdv.onrender.com
+- **GitHub Repository:** [StockWise Source Code](https://github.com/ShriyanshRajpoot/SWYNEX-Frontend-Integration)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📊 Interactive inventory dashboard
+- 📦 Add and manage products
+- 📈 Monitor total products and stock units
+- 💰 Track inventory value
+- ⚠️ Identify low-stock products
+- 🔄 Persistent product storage using MongoDB
+- 📱 Responsive user interface
+- 🌙 Dark mode support
+- 📋 Stock adjustment and inventory reports
+- 🛒 Smart order management interface
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+- React.js
+- Vite
+- JavaScript
+- CSS
+
+### Backend
+- Node.js
+- Express.js
+- REST API
+
+### Database
+- MongoDB Atlas
+
+### Deployment
+- Vercel – Frontend Hosting
+- Render – Backend Hosting
+- MongoDB Atlas – Cloud Database
+
+## 📸 Screenshots
+
+### Dashboard
+![StockWise Dashboard](screenshots/dashboard.png)
+
+### Product Management
+![StockWise Products](screenshots/products.png)
+
+## ⚙️ Local Setup Instructions
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd SWYNEX-Frontend-Integration
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the frontend project root.
+
+```env
+VITE_API_URL=https://swynex-backend-api-and-database-hbdv.onrender.com/api/products
+```
+
+### 5. Start the Frontend
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+### 6. Backend Setup
+
+Clone or navigate to the backend repository and install dependencies:
+
+```bash
+npm install
+```
+
+Configure the backend environment variables:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+Start the backend:
+
+```bash
+npm start
+```
+
+Ensure MongoDB Atlas Network Access and database credentials are configured correctly.
+
+## 🎯 Project Objective
+
+The objective of StockWise is to provide a simple and efficient inventory management solution that helps users organize products, monitor stock availability, and maintain inventory records through a web-based application.
+
+## 👨‍💻 Developer
+
+Developed as a full-stack application project.
+
+## 📄 License
+
+This project is intended for educational and portfolio purposes.
