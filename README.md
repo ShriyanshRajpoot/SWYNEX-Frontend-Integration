@@ -6,7 +6,6 @@ A full-stack inventory management application designed to help businesses manage
 
 - **Frontend:** [StockWise Live App](https://swynex-frontend-integration-nu.vercel.app/)
 - **Backend API:** https://swynex-backend-api-and-database-hbdv.onrender.com
-- **GitHub Repository:** [StockWise Source Code](https://github.com/ShriyanshRajpoot/SWYNEX-Frontend-Integration)
 
 ## ✨ Features
 
